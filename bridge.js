@@ -1,9 +1,9 @@
 const net = require("net");
 const http = require("http");
 
-const POOL_HOST = "public-pool.io";
+const POOL_HOST = "pool.nerdminer.io";
 const POOL_PORT = 3333;
-const WALLET_WORKER = "bc1q4kzqw80luawl3lkk9san2avt5he8lz7ne8wyjp.worker";
+const WALLET_WORKER = "bc1q4kzqw80luawl3lkk9san2avt5he8lz7ne8wyjp";
 const POOL_PASS = "x";
 const HTTP_PORT = process.env.PORT || 8080;
 
